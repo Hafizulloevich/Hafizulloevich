@@ -1,11 +1,12 @@
 <div align="center">
-
+<h1 align="center">
+Mirzohamidullo Hoshimov
+</h1>
 <p align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&text=Hello!&height=100&section=header"/>
 </p>
 
 <p>
-I'm Mirzohamidullo Hoshimov, a student at Woosong University based in Daejeon, Korea.
 <br />
 I'm passionate about Machine Learning, Computer Vision, Natural Language Processing, and Recurrent Neural Networks.
 <br />
@@ -36,6 +37,11 @@ Let's Connect and have a Chat!💬
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="45" height="45" />
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="45" height="45" />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" alt="figma" width="45" height="45"/>
+<img src="https://github.com/devicons/devicon/blob/ff435a0fff0391aefbf70d63a3fe7cfe64f82df0/icons/c/c-original.svg" alt="figma" width="45" height="45"/>
+<img src="https://github.com/devicons/devicon/blob/ff435a0fff0391aefbf70d63a3fe7cfe64f82df0/icons/csharp/csharp-plain.svg" alt="figma" width="45" height="45"/>
+<img src="https://github.com/devicons/devicon/blob/ff435a0fff0391aefbf70d63a3fe7cfe64f82df0/icons/cplusplus/cplusplus-plain.svg" alt="figma" width="45" height="45"/>
+<img src="https://github.com/devicons/devicon/blob/ff435a0fff0391aefbf70d63a3fe7cfe64f82df0/icons/dot-net/dot-net-plain-wordmark.svg" alt="figma" width="45" height="45"/>
+
 </p>
 
 <div align="center">
